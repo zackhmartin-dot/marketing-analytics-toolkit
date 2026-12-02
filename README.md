@@ -9,7 +9,7 @@ Four small, tested, dependency-light tools for marketing measurement and workflo
 | **Inbox triage scorer** (`inbox/`) | Reference scorer for the `daily-inbox-triage` skill: filters bulk, ranks the rest 0 to 100 on five factors, prints the reasoning | `python3 inbox/inbox_triage.py data/sample_inbox.json --me jordan@northwind-demo.example --own-domain northwind-demo.example --vip dana.cho@northwind-demo.example --now 2026-12-02T07:30` |
 | **UTM linter** (`utm/`) | Checks UTM-tagged URLs against a naming standard and fixes the mechanical issues | `python3 utm/utm_lint.py utm/sample_urls.csv` |
 
-![Sample dashboard](docs/dashboard-preview.png)
+![Sample dashboard](docs/dashboard-preview.svg)
 
 ## Why this exists
 
