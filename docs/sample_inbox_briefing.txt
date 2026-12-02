@@ -1,0 +1,73 @@
+Morning briefing, Wednesday December 02, 2026
+
+Scanned: 228. Already handled: 3. Bulk: 195 (promotions 135, updates 30, social 30). Candidates ranked: 28.
+
+REPLY FIRST
+
+1. dana.cho@northwind-demo.example | Board deck numbers | received Wed 06:40 | score 83
+     +35 Time sensitivity: deadline Wed Dec 02 10:00 (stated: 'by 10am')
+     +18 Stakes: mentions blocking, exec
+     +15 Sender: VIP sender
+     +15 Directness: you are the only recipient, with a direct request
+
+REPLY TODAY
+
+2. recruiting@talentpath.example | Interview times | received Wed 06:05 | score 67
+     +35 Time sensitivity: deadline Wed Dec 02 12:00 (stated: 'by 12pm')
+     +15 Directness: you are the only recipient, with a direct request
+     +9 Stakes: mentions people
+     +8 Sender: known contact you have written to
+
+3. client-lead@harborco.example | Renewal agreement for signature | received Tue 16:10 | score 60
+     +18 Stakes: mentions customer, legal
+     +15 Sender: VIP sender
+     +15 Directness: you are the only recipient, with a direct request
+     +12 Time sensitivity: deadline Fri Dec 04 17:00 (stated: 'by friday')
+
+4. ops@northwind-demo.example | Urgent: checkout error affecting customers | received Wed 07:10 | score 47
+     +20 Time sensitivity: urgent wording ('urgent'), no date given (inferred)
+     +12 Directness: one of 3 recipients, with a direct request
+     +9 Stakes: mentions customer
+     +6 Sender: colleague
+
+THIS WEEK
+
+5. lee.wu@northwind-demo.example | Moving tomorrow's 9am sync to 8am | received Wed 06:50 | score 43
+     +22 Time sensitivity: deadline Thu Dec 03 09:00 (stated: 'tomorrow's 9am')
+     +15 Directness: you are the only recipient, with a direct request
+     +6 Sender: colleague
+
+6. partner@brightlane.example | Following up on the proposal | received Sun 10:00 | score 37
+     +12 Directness: you are the only recipient, with a question
+     +9 Stakes: mentions customer
+     +8 Sender: known contact you have written to
+     +8 Waiting: waiting 2 day(s), sender is nudging
+
+7. person1@northwind-demo.example | Note 2 | received Tue 15:00 | score 30
+     +12 Time sensitivity: deadline Fri Dec 04 17:00 (stated: 'this week')
+     +12 Directness: you are the only recipient, with a question
+     +6 Sender: colleague
+
+8. sam.ortiz@northwind-demo.example | Q4 budget sheet | received Tue 14:20 | score 27
+     +12 Directness: you are the only recipient, with a question
+     +9 Stakes: mentions money
+     +6 Sender: colleague
+
+9. person1@northwind-demo.example | Note 10 | received Tue 10:00 | score 24
+     +12 Time sensitivity: deadline Fri Dec 04 17:00 (stated: 'this week')
+     +6 Sender: colleague
+     +6 Directness: you are cc'd, with a question
+
+10. person4@northwind-demo.example | Note 5 | received Mon 12:00 | score 23
+     +15 Directness: you are the only recipient, with a direct request
+     +6 Sender: colleague
+     +2 Waiting: waiting 1 day(s)
+
+
+VERIFY BEFORE ACTING (possible scams, not ranked)
+  - ceo.office@mailbox-support.example | URGENT wire transfer today (urgency plus a request for money or credentials from an unknown sender)
+
+AUTOMATED BUT POSSIBLY IMPORTANT
+  - notifications@payments-demo.example | Payment failed for your subscription
+
+FYI items: 18
