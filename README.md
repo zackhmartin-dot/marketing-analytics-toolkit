@@ -1,5 +1,7 @@
 # Marketing Analytics Toolkit
 
+[![tests](https://github.com/zackhmartin-dot/marketing-analytics-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/zackhmartin-dot/marketing-analytics-toolkit/actions/workflows/tests.yml)
+
 Four small, tested, dependency-light tools for marketing measurement and workflow. All data is synthetic.
 
 | Tool | What it does | Run it |
