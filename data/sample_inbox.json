@@ -1,0 +1,4121 @@
+[
+ {
+  "id": "m068",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #35",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m140",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #32",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m038",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #5",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T06:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m098",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #65",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m024",
+  "from": "person2@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a10@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 11",
+  "body": "Thoughts on the new landing page copy?",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m049",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #16",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m222",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #24",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m179",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #11",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m200",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #2",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T00:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m070",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #37",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m177",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #9",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m144",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #36",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m212",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #14",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m004",
+  "from": "sam.ortiz@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Q4 budget sheet",
+  "body": "Quick question on the Q4 budget sheet: is the paid line meant to include agency fees?",
+  "received": "2026-12-01T14:20",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m065",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #32",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m131",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #23",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m151",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #43",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T07:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m224",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #26",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m057",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #24",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m132",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #24",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m118",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #10",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m104",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #71",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m184",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #16",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m059",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #26",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m043",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #10",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m054",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #21",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m079",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #46",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m150",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #42",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m003",
+  "from": "recruiting@talentpath.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Interview times",
+  "body": "Can you confirm one of these interview times by 12pm today? The hiring team is holding the slots.",
+  "received": "2026-12-02T06:05",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": true
+ },
+ {
+  "id": "m018",
+  "from": "person4@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 5",
+  "body": "Can you review the draft deck by next week?",
+  "received": "2026-11-30T12:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m141",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #33",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m113",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #5",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m085",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #52",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m173",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #5",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T02:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m194",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #26",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m134",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #26",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m210",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #12",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m044",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #11",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m046",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #13",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m174",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #6",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T00:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m226",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #28",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m015",
+  "from": "person1@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 2",
+  "body": "Quick sync this week?",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m114",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #6",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T07:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m020",
+  "from": "person6@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 7",
+  "body": "Thoughts on the new landing page copy?",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m221",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #23",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m127",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #19",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m107",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #74",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m034",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #1",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m101",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #68",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m172",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #4",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m037",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #4",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m028",
+  "from": "person6@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a14@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 15",
+  "body": "Where is the latest brand guide?",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m153",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #45",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m217",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #19",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T02:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m112",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #4",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m161",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #53",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m002",
+  "from": "client-lead@harborco.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Renewal agreement for signature",
+  "body": "Please sign the renewal agreement by Friday so legal can file it. Let me know if the terms are a problem.",
+  "received": "2026-12-01T16:10",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": true
+ },
+ {
+  "id": "m115",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #7",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T00:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m208",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #10",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m196",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #28",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m227",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #29",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T03:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m207",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #9",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m164",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #56",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m123",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #15",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m167",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #59",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T03:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m014",
+  "from": "person0@northwind-demo.example",
+  "to": [
+   "team@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 1",
+  "body": "Heads up: I am out on Friday.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m169",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #1",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m187",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #19",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m030",
+  "from": "person0@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a16@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 17",
+  "body": "Thoughts on the new landing page copy?",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m069",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #36",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T03:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m143",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #35",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m138",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #30",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m205",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #7",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T01:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m130",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #22",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m193",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #25",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m195",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #27",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T01:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m082",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #49",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m146",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #38",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T03:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m108",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #75",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m105",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #72",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m033",
+  "from": "person3@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a19@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 20",
+  "body": "Thoughts on the new landing page copy?",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m218",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #20",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m109",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #1",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m188",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #20",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T03:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m064",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #31",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m183",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #15",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m116",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #8",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m032",
+  "from": "person2@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 19",
+  "body": "Heads up: I am out on Friday.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m106",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #73",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T04:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m137",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #29",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m157",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #49",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m012",
+  "from": "sam.ortiz@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Re: vendor notes 2",
+  "body": "Thanks, sounds good.",
+  "received": "2026-12-01T15:01",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": true,
+  "replied_before": true
+ },
+ {
+  "id": "m063",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #30",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m199",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #1",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m192",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #24",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T05:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m125",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #17",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m013",
+  "from": "sam.ortiz@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Re: vendor notes 3",
+  "body": "Thanks, sounds good.",
+  "received": "2026-12-01T15:02",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": true,
+  "replied_before": true
+ },
+ {
+  "id": "m045",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #12",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m128",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #20",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m067",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #34",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m071",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #38",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m005",
+  "from": "partner@brightlane.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Following up on the proposal",
+  "body": "Following up on the proposal I sent last week. Any update on your side?",
+  "received": "2026-11-29T10:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": true
+ },
+ {
+  "id": "m163",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #55",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m022",
+  "from": "person0@northwind-demo.example",
+  "to": [
+   "team@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 9",
+  "body": "Where is the latest brand guide?",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m053",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #20",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m088",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #55",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m122",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #14",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m058",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #25",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T03:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m008",
+  "from": "pat.kim@northwind-demo.example",
+  "to": [
+   "team@northwind-demo.example"
+  ],
+  "cc": [
+   "jordan@northwind-demo.example"
+  ],
+  "subject": "FYI updated roadmap",
+  "body": "Sharing the updated roadmap for reference.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m155",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #47",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m182",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #14",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m228",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #30",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m129",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #21",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T06:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m198",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #30",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m078",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #45",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m176",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #8",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m149",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #41",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m027",
+  "from": "person5@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a13@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 14",
+  "body": "Question about the report template?",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m087",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #54",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m023",
+  "from": "person1@northwind-demo.example",
+  "to": [
+   "team@northwind-demo.example"
+  ],
+  "cc": [
+   "jordan@northwind-demo.example"
+  ],
+  "subject": "Note 10",
+  "body": "Quick sync this week?",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m145",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #37",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m100",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #67",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m135",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #27",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m136",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #28",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T07:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m209",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #11",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m202",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #4",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m139",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #31",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m073",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #40",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m203",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #5",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m175",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #7",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m197",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #29",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m080",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #47",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m094",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #61",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T06:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m103",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #70",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m021",
+  "from": "person7@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 8",
+  "body": "Question about the report template?",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m060",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #27",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T04:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m007",
+  "from": "ceo.office@mailbox-support.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "URGENT wire transfer today",
+  "body": "I need you to buy gift cards today and send the codes. Do not tell anyone. Wire transfer details to follow.",
+  "received": "2026-12-02T05:55",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m189",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #21",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T07:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m154",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #46",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T04:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m178",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #10",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T05:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m062",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #29",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T04:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m148",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #40",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T01:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m219",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #21",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m084",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #51",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m031",
+  "from": "person1@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 18",
+  "body": "Heads up: I am out on Friday.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m171",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #3",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m165",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #57",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T01:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m117",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #9",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m006",
+  "from": "ops@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "dev1@northwind-demo.example",
+   "dev2@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Urgent: checkout error affecting customers",
+  "body": "Can you look at the checkout error? Customers are reporting failures.",
+  "received": "2026-12-02T07:10",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m016",
+  "from": "person2@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a2@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 3",
+  "body": "Can you review the draft deck by next week?",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m081",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #48",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m095",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #62",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m089",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #56",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m156",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #48",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T19:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m185",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #17",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m191",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #23",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m220",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #22",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T07:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m074",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #41",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m042",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #9",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m072",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #39",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m029",
+  "from": "person7@northwind-demo.example",
+  "to": [
+   "team@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 16",
+  "body": "Question about the report template?",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m066",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #33",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m142",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #34",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T00:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m039",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #6",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m225",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #27",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T01:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m213",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #15",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T07:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m096",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #63",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T02:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m019",
+  "from": "person5@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 6",
+  "body": "Thoughts on the new landing page copy?",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m041",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #8",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m168",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #60",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T00:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m040",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #7",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T04:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m050",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #17",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m026",
+  "from": "person4@northwind-demo.example",
+  "to": [
+   "team@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 13",
+  "body": "Heads up: I am out on Friday.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m119",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #11",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T01:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m120",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #12",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T03:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m083",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #50",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m216",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #18",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T00:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m159",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #51",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m077",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #44",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m121",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #13",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m110",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #2",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m001",
+  "from": "dana.cho@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Board deck numbers",
+  "body": "Can you send the updated pipeline numbers by 10am today? I need to approve the deck before the board meeting.",
+  "received": "2026-12-02T06:40",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m215",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #17",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T05:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m170",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #2",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T12:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m124",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #16",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m126",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #18",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m011",
+  "from": "sam.ortiz@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Re: vendor notes 1",
+  "body": "Thanks, sounds good.",
+  "received": "2026-12-01T15:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": true,
+  "replied_before": true
+ },
+ {
+  "id": "m051",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #18",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m052",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #19",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T04:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m048",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #15",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T01:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m009",
+  "from": "notifications@payments-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Payment failed for your subscription",
+  "body": "Your payment failed. Update your card to keep access.",
+  "received": "2026-12-02T03:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m201",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #3",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T02:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m025",
+  "from": "person3@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example",
+   "a11@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Note 12",
+  "body": "Can you review the draft deck by next week?",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m017",
+  "from": "person3@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [
+   "jordan@northwind-demo.example"
+  ],
+  "subject": "Note 4",
+  "body": "Thoughts on the new landing page copy?",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m102",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #69",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T07:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m047",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #14",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T02:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m190",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #22",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T04:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m056",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #23",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m147",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #39",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T07:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m152",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #44",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T01:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m010",
+  "from": "lee.wu@northwind-demo.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Moving tomorrow's 9am sync to 8am",
+  "body": "Moving tomorrow's 9am sync to 8am. Can you confirm?",
+  "received": "2026-12-02T06:50",
+  "is_unread": true,
+  "labels": [
+   "inbox"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m133",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #25",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m093",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #60",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m111",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #3",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m162",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #54",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m206",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #8",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m076",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #43",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m166",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #58",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m092",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #59",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m186",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #18",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T02:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m035",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #2",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T18:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m223",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #25",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m099",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #66",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T00:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m204",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #6",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T20:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m090",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #57",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m181",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #13",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m158",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #50",
+  "body": "Read more on our site.",
+  "received": "2026-12-02T00:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m086",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #53",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T16:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m075",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #42",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T02:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m061",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #28",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T13:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m214",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #16",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T14:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m091",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #58",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T11:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m097",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #64",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T05:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m160",
+  "from": "deals@shopsmart.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Sale ends today: 40% off #52",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T17:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m180",
+  "from": "no-reply@socialnet.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "You have new notifications #12",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T10:00",
+  "is_unread": true,
+  "labels": [
+   "social"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m036",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #3",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T09:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m055",
+  "from": "newsletter@marketingweekly.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Weekly marketing digest #22",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T06:00",
+  "is_unread": true,
+  "labels": [
+   "promotions"
+  ],
+  "has_unsubscribe": true,
+  "last_sender_is_me": false,
+  "replied_before": false
+ },
+ {
+  "id": "m211",
+  "from": "updates@toolvendor.example",
+  "to": [
+   "jordan@northwind-demo.example"
+  ],
+  "cc": [],
+  "subject": "Product update: new features #13",
+  "body": "Read more on our site.",
+  "received": "2026-12-01T08:00",
+  "is_unread": true,
+  "labels": [
+   "updates"
+  ],
+  "has_unsubscribe": false,
+  "last_sender_is_me": false,
+  "replied_before": false
+ }
+]
