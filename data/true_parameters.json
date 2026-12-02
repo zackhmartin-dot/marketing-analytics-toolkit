@@ -1,0 +1,31 @@
+{
+  "note": "Synthetic data. These are the parameters used to generate it.",
+  "weeks": 156,
+  "seed": 7,
+  "channels": {
+    "meta": {
+      "mean_spend": 20000,
+      "decay": 0.4,
+      "k_frac": 0.5,
+      "beta": 90000,
+      "true_total_contribution": 6940071.786401972,
+      "true_avg_return_per_dollar": 2.2342955253325423
+    },
+    "search": {
+      "mean_spend": 15000,
+      "decay": 0.1,
+      "k_frac": 0.4,
+      "beta": 60000,
+      "true_total_contribution": 4696208.683382467,
+      "true_avg_return_per_dollar": 1.9722790701065618
+    },
+    "tv": {
+      "mean_spend": 25000,
+      "decay": 0.7,
+      "k_frac": 0.7,
+      "beta": 110000,
+      "true_total_contribution": 7475908.8262249725,
+      "true_avg_return_per_dollar": 1.9269494111408905
+    }
+  }
+}
